@@ -1,0 +1,14 @@
+curl --location 'https://api.sankhya.com.br/gateway/v1/mgecom/service.sbr?serviceName=CACSP.incluirNota&outputType=json' \
+--header 'Authorization: Bearer eyJub21lQXBsaWNhY2FvIjoiU2ozUFpWaU9aamFQYzEvbTUxY25Wdz09IiwiY29kUGFyYyI6IlJvdDYzWFAzeTU0eGtpMllrUnhUWUE9PSIsImpzZXNzaW9uSWQiOiI5dHlTVGdzOU91UlZWU1RLQkx6UHdjbW5sb3gxZVZncE8xZlpBRlVBb1NUUmxjZ0FwRXBxQ3Zwa1htemtVRXkyIiwicGxhaW5Ob21lSW50ZWdyYWRvciI6IjIgRkxFWCBURUxFQ09NIExUREEgTUUiLCJhbWJpZW50ZSI6InByZCIsIm5vbWVJbnRlZ3JhZG9yIjoidFR1RUZjS1MwQk9rSENDRkpxajdyLytvTUdmSWRWN1lpTkZlWFBJMkJ6RT0iLCJub21lQ2xpZW50ZSI6IittM3d0VmJ6V2o0M0dDcG1ZMkhyOVE9PSIsImFwcGxpY2F0aW9uSWQiOiIzQTJ5bkRFMmdTMUIvVml5a0lHVERDaS9PYmUvK3JrRTM4cXl2ajVTV3ZaRHd2SjlsYVVITnJzMUNQVW02THFGIiwidXJsIjoiSVJxSHlWQTFGYzlwMUlyRjRCVGhYN01OcXN1UHJONkJ6MUl4RWJFbk5FbG8vdldubmFyU2NRWGpXQmgvaWQrUiIsIm9yaWdlbUFwbGljYWNhbyI6Imx5cUNkNnlhUlQwZWxiTFF6bWxFeXc9PSIsInBsYWluTm9tZUFwbGljYWNhbyI6Ik1vc2tpdC1DUk0iLCJhbGciOiJSUzUxMiJ9.eyJpYXQiOjE3NDQxMzk2MTEsImV4cCI6MTc0NDE4MjgxMX0.FWiim9ex20iMYjuF29a7foxl3ozQurmyDvNmmnPT6PzkNYSrLBEIoeO_I-0PhyJncxhJdg0dSA7ndaN2IzqyOykKJHXCxoLzNn0blkoM8IoPjw8pOZKx5r7Yt_Woze4yoD_mdJy9nK_KhUNvfnM4Nt_Z1E4MmbKM_TIkgwUvFWq4Vf8mxAyGbXY9N0mJAZYmktf2Wlj2Mv7dMX4Cx4uPY9WbF5m6WWXye3yUqprsFVsSAVZuPGafPOqLMWGVkRP--sEVKJD7hzMKURxpDLTx_tbHVSKoc5ARAQoYVR2mZQ7b8mqCWVG44Hu8u4pnQZgTaQ_Xkr8kHTun-6aIUDoEej-PDHusgr7NcM7t1s36hBLYRnSLsKND7xADBfn9iRsoyyh0E0qFG4-7P8eYcQBP0wZa19o7tw2vsyLkCLIDnm9QnzB3sMbN-QKQB7bTSF5ft_dYlus3JiWN6Ikc0P7C-DgrT7ppPtDDZ6ygIrXrYf9UA6_OXqVhfJI5X2euOlRqTJHH88uNBdGL7zCCdGpXfFRsB1GqE72E911ReUiegs0i3x6_1JRyYI7VMvXyvY5XN3TiX5CiFqIiXZSgflrYHbgbqj6gx8XBf1aBZSxK1gUJrHlxVkhhn-fiD0FDz5Ug4v_BXOPTaEjl-vd7IXeurF1KPrDAMavTTieoWIEmFH0' \
+--header 'Content-Type: application/json' \
+--data '{"serviceName":"CACSP.incluirNota","requestBody":{"nota":{"cabecalho":{"nunota":{},"dtneg":{"$":"08/04/2025"},"codtipoper":{"$":29},"codtipvenda":{"$":27},"codemp":{"$":7},"codparc":{"$":5435},"codvend":{"$":36},"tipmov":{"$":"P"},"aD_STATUSORC":{"$":"1"},"vlrnota":{"$":0.0},"codusuinc":{"$":null},"codcencus":{"$":103},"tipfrete":{"$":"N"},"ciF_FOB":{"$":"C"},"codnat":{"$":1010000}},"itens":null}}}
+
+
+----------------------------------------------------- RETORNO ---------------------------------------------------------------------
+{
+    "serviceName": "CACSP.incluirNota",
+    "status": "0",
+    "pendingPrinting": "false",
+    "transactionId": "CC236A1950857CEE4AE9A9FD8C4343F6",
+    "statusMessage": "CabecalhoNota: XML não possui elemento de PK 'NUNOTA'."
+}
