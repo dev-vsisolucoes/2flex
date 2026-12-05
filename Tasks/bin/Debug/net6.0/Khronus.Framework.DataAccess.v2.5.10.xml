@@ -1,9 +1,20 @@
 <?xml version="1.0"?>
 <doc>
     <assembly>
-        <name>Khronus.Framework.DataAccess.v2.5.9</name>
+        <name>Khronus.Framework.DataAccess.v2.5.10</name>
     </assembly>
     <members>
+        <member name="T:Khronus.Framework.DataAccess.Components.DataAdapterFactory">
+            <summary>
+            Summary description for CommandFactory
+            </summary>
+        </member>
+        <member name="T:Khronus.Framework.DataAccess.Components.SqlParser`1">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
         <member name="P:Khronus.Framework.DataAccess.Components.SqlParser`1.SelectPart">
             <summary>
             
@@ -74,6 +85,24 @@
             
             </summary>
         </member>
+        <member name="T:Khronus.Framework.DataAccess.Components.CommandFactory">
+            <summary>
+            Summary description for CommandFactory
+            </summary>
+        </member>
+        <member name="T:Khronus.Framework.DataAccess.Components.ConnectionFactory">
+            <summary>
+            Summary description for ConnectionFactory
+            </summary>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.Components.ConnectionFactory.GetConnection(Khronus.Framework.DataAccess.Components.ConnectionProviders,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="provider"></param>
+            <param name="connectionString"></param>
+            <returns></returns>
+        </member>
         <member name="T:Khronus.Framework.DataAccess.Components.DataAccessManager">
             <summary>
             
@@ -143,7 +172,21 @@
             <param name="statement"></param>
             <returns></returns>
         </member>
+        <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.ExecuteAsync(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="statement"></param>
+            <returns></returns>
+        </member>
         <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.Insert(Khronus.Framework.DataAccess.ORM.BusinessObjectBase)">
+            <summary>
+            
+            </summary>
+            <param name="bo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.InsertAsync(Khronus.Framework.DataAccess.ORM.BusinessObjectBase)">
             <summary>
             
             </summary>
@@ -157,7 +200,21 @@
             <param name="bo"></param>
             <returns></returns>
         </member>
+        <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.UpdateAsync(Khronus.Framework.DataAccess.ORM.BusinessObjectBase)">
+            <summary>
+            
+            </summary>
+            <param name="bo"></param>
+            <returns></returns>
+        </member>
         <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.Delete(Khronus.Framework.DataAccess.ORM.BusinessObjectBase)">
+            <summary>
+            
+            </summary>
+            <param name="bo"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.DeleteAsync(Khronus.Framework.DataAccess.ORM.BusinessObjectBase)">
             <summary>
             
             </summary>
@@ -237,7 +294,23 @@
             <param name="parameters"></param>
             <returns></returns>
         </member>
+        <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.ExecuteReaderAsync(System.String,System.Data.Common.DbParameter[])">
+            <summary>
+            
+            </summary>
+            <param name="sql"></param>
+            <param name="parameters"></param>
+            <returns></returns>
+        </member>
         <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.ExecuteDataTable(System.String,System.Data.Common.DbParameter[])">
+            <summary>
+            
+            </summary>
+            <param name="sql"></param>
+            <param name="parameters"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.ExecuteDataTableAsync(System.String,System.Data.Common.DbParameter[])">
             <summary>
             
             </summary>
@@ -253,6 +326,14 @@
             <returns></returns>
         </member>
         <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.ExecuteNonQuery(System.String,System.Data.Common.DbParameter[])">
+            <summary>
+            
+            </summary>
+            <param name="sql"></param>
+            <param name="parameters"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.ExecuteNonQueryAsync(System.String,System.Data.Common.DbParameter[])">
             <summary>
             
             </summary>
@@ -279,12 +360,6 @@
             <param name="param3"></param>
             <param name="statement"></param>
             <returns></returns>
-        </member>
-        <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.Log(System.Data.Common.DbCommand)">
-            <summary>
-            
-            </summary>
-            <param name="command"></param>
         </member>
         <member name="M:Khronus.Framework.DataAccess.Components.DataAccessManager.GetDbType(System.Type)">
             <summary>
@@ -335,6 +410,38 @@
             Summary description for ParameterFactory
             </summary>
         </member>
+        <member name="T:Khronus.Framework.DataAccess.ORM.BusinessObjectBase">
+            <summary>
+            Summary description for BusinessObjectBase
+            </summary>
+        </member>
+        <member name="P:Khronus.Framework.DataAccess.ORM.BusinessObjectBase.CurrentOperation">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Khronus.Framework.DataAccess.ORM.BusinessObjectBase.BusinessObjectManager">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:Khronus.Framework.DataAccess.ORM.BusinessObjectBase.DisabledValidation">
+            <summary>
+            Permite desabilitar a validação automatica do modelo
+            </summary>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectBase.ToString">
+            <summary>
+            Serialização customizada do modelo
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectBase.Validate">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
         <member name="T:Khronus.Framework.DataAccess.ORM.BusinessObjectManager">
             <summary>
             
@@ -374,7 +481,23 @@
             <param name="type"></param>
             <returns></returns>
         </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.InsertAsync``1(``0)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
         <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.Update``1(``0)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.UpdateAsync``1(``0)">
             <summary>
             
             </summary>
@@ -390,7 +513,7 @@
             <param name="type"></param>
             <returns></returns>
         </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ValidateBusinessObject``1(``0)">
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.DeleteAsync``1(``0)">
             <summary>
             
             </summary>
@@ -407,29 +530,14 @@
             <param name="valueList"></param>
             <returns></returns>
         </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.FindByKey``1(System.Object[])">
-            <summary>
-            
-            </summary>
-            <typeparam name="T"></typeparam>
-            <param name="keyValues"></param>
-            <returns></returns>
-        </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.FindByFilter``1(System.String,System.Boolean)">
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.FindByFilter``1(System.String,System.Boolean,System.Boolean)">
             <summary>
             
             </summary>
             <typeparam name="T"></typeparam>
             <param name="filter"></param>
             <param name="filterByStore"></param>
-            <returns></returns>
-        </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByKey``1(System.Object[])">
-            <summary>
-            
-            </summary>
-            <typeparam name="T"></typeparam>
-            <param name="keyValues"></param>
+            <param name="filterInactive"></param>
             <returns></returns>
         </member>
         <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByFilter``1">
@@ -439,16 +547,27 @@
             <typeparam name="T"></typeparam>
             <returns></returns>
         </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByFilter``1(System.String,System.Boolean)">
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByFilter``1(System.String,System.Boolean,System.Boolean)">
             <summary>
             
             </summary>
             <typeparam name="T"></typeparam>
             <param name="filter"></param>
             <param name="filterByStore"></param>
+            <param name="filterInactive"></param>
             <returns></returns>
         </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByFilter``1(System.String,System.String,System.Boolean)">
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByFilterAsync``1(System.String,System.Boolean,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="filter"></param>
+            <param name="filterByStore"></param>
+            <param name="filterInactive"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByFilter``1(System.String,System.String,System.Boolean,System.Boolean)">
             <summary>
             
             </summary>
@@ -456,18 +575,41 @@
             <param name="filter"></param>
             <param name="order"></param>
             <param name="filterByStore"></param>
+            <param name="filterInactive"></param>
             <returns></returns>
         </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByStatement``1(System.String,System.Boolean)">
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByFilterAsync``1(System.String,System.String,System.Boolean,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="filter"></param>
+            <param name="order"></param>
+            <param name="filterByStore"></param>
+            <param name="filterInactive"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByStatement``1(System.String,System.Boolean,System.Boolean)">
             <summary>
             
             </summary>
             <typeparam name="T"></typeparam>
             <param name="statement"></param>
             <param name="filterByStore"></param>
+            <param name="filterInactive"></param>
             <returns></returns>
         </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ExecuteStatement``1(System.String)">
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ListByStatementAsync``1(System.String,System.Boolean,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="statement"></param>
+            <param name="filterByStore"></param>
+            <param name="filterInactive"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ExecuteStatement``1(System.String,System.Boolean,System.Boolean)">
             <summary>
             
             </summary>
@@ -475,7 +617,17 @@
             <param name="statement"></param>
             <returns></returns>
         </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.CreateStatement(System.Collections.Generic.List{System.Data.Common.DbParameter},System.Type,System.Text.StringBuilder,System.Object[])">
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ExecuteStatementAsync``1(System.String,System.Boolean,System.Boolean)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="statement"></param>
+            <param name="filterByStore"></param>
+            <param name="filterInactive"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.CreateStatement(System.Collections.Generic.List{System.Data.Common.DbParameter},System.Type,System.Text.StringBuilder,System.Object[],System.Boolean,System.Boolean)">
             <summary>
             
             </summary>
@@ -507,7 +659,23 @@
             <param name="readOnly"></param>
             <returns></returns>
         </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.ValidateBusinessObject``1(``0)">
+            <summary>
+            
+            </summary>
+            <typeparam name="T"></typeparam>
+            <param name="type"></param>
+            <returns></returns>
+        </member>
         <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.GetNumerator(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="store"></param>
+            <param name="module"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.BusinessObjectManager.GetNumeratorAsync(System.String,System.String)">
             <summary>
             
             </summary>
@@ -537,11 +705,55 @@
             </summary>
             
         </member>
+        <member name="T:Khronus.Framework.DataAccess.ORM.IsCreateUserNameFieldAttribute">
+            <summary>
+            Summary description for IsIndentity
+            </summary>
+            
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.IsCreateUserNameFieldAttribute.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Khronus.Framework.DataAccess.ORM.IsCreateUserFieldAttribute">
+            <summary>
+            Summary description for IsIndentity
+            </summary>
+            
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.IsCreateUserFieldAttribute.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
         <member name="T:Khronus.Framework.DataAccess.ORM.IsFileField">
             <summary>
             Summary description for IsIndentity
             </summary>
             
+        </member>
+        <member name="T:Khronus.Framework.DataAccess.ORM.IsLastUpdateUserNameFieldAttribute">
+            <summary>
+            Summary description for IsIndentity
+            </summary>
+            
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.IsLastUpdateUserNameFieldAttribute.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:Khronus.Framework.DataAccess.ORM.IsLastUpdateUserFieldAttribute">
+            <summary>
+            Summary description for IsIndentity
+            </summary>
+            
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.IsLastUpdateUserFieldAttribute.#ctor">
+            <summary>
+            
+            </summary>
         </member>
         <member name="T:Khronus.Framework.DataAccess.ORM.IsLastUpdateDateTimeFieldAttribute">
             <summary>
@@ -571,6 +783,16 @@
             </summary>
             
         </member>
+        <member name="T:Khronus.Framework.DataAccess.ORM.IsInactiveFieldAttribute">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.IsInactiveFieldAttribute.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
         <member name="T:Khronus.Framework.DataAccess.ORM.IsIndentityAttribute">
             <summary>
             Summary description for IsIndentity
@@ -599,11 +821,27 @@
             Summary description for TableAttribute
             </summary>
         </member>
+        <member name="F:Khronus.Framework.DataAccess.ORM.TableAttribute.tableName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.TableAttribute.#ctor(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="tableName"></param>
+        </member>
         <member name="T:Khronus.Framework.DataAccess.ORM.IsUUIDAttribute">
             <summary>
             Summary description for UUIDAttr
             </summary>
             
+        </member>
+        <member name="M:Khronus.Framework.DataAccess.ORM.IsUUIDAttribute.#ctor">
+            <summary>
+            
+            </summary>
         </member>
         <member name="T:Khronus.Framework.DataAccess.ORM.ValueObject">
             <summary>
@@ -619,17 +857,6 @@
             <summary>
             Date e hora da ultima atualização
             </summary>
-        </member>
-        <member name="P:Khronus.Framework.DataAccess.ORM.ValueObject.DisabledValidation">
-            <summary>
-            Permite desabilitar a validação automatica do modelo
-            </summary>
-        </member>
-        <member name="M:Khronus.Framework.DataAccess.ORM.ValueObject.ToString">
-            <summary>
-            Serialização customizada do modelo
-            </summary>
-            <returns></returns>
         </member>
     </members>
 </doc>

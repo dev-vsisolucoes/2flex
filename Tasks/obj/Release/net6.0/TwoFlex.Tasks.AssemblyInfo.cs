@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TwoFlex.Tasks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c199121684ca4f15598106602097800f8d16ff3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba26c5468edc4b87fb6a05b35438fcba92fddc0d")]
 [assembly: System.Reflection.AssemblyProductAttribute("TwoFlex.Tasks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TwoFlex.Tasks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
